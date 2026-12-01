@@ -2,7 +2,7 @@
 
 Projects by Momo Kihara.
 
-| Folder | What it is |
+| Folder | Content |
 | --- | --- |
 | [`personal-website-2026/`](personal-website-2026/) | Personal website, published at https://lookformomo.github.io/ |
 
